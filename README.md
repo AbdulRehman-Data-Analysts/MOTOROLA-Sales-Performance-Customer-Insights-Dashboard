@@ -1,4 +1,4 @@
- MOTOROLA-Sales-Performance-Customer-Insights-PowerBI-Dashboard
+## MOTOROLA-Sales-Performance-Customer-Insights-PowerBI-Dashboard
  An Interactive Business Intelligence & Data Analytics Project | Microsoft Power BI
 
 ## 📊 Project Overview
